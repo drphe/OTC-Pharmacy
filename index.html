@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>			
@@ -499,6 +498,8 @@ function renderMain() {
     div({},div({style:{fontSize:'14px',fontWeight:900}},'OTC Review Tool (BETA)'),div({style:{fontSize:'11px',opacity:.7}},'Ôn tập thực hành chuyên môn cho Dược sĩ/Bác sĩ')),
     disease?btn({style:{marginLeft:'auto',background:'rgba(255,255,255,.2)',border:'1px solid rgba(255,255,255,.3)',borderRadius:'7px',padding:'5px 12px',color:'white',fontSize:'12px',fontWeight:700,cursor:'pointer'},onclick:()=>{S.page='dosing';render();}},'📋 Các gợi ý công thức + Tương tác'):null,
     disease?btn({style:{marginLeft:'6px',background:'linear-gradient(135deg,#fbbf24,#f59e0b)',border:'none',borderRadius:'7px',padding:'5px 12px',color:'#1a2e2a',fontSize:'12px',fontWeight:800,cursor:'pointer',boxShadow:'0 2px 8px rgba(251,191,36,.3)'},onclick:()=>{S.quizOpen=true;S.quizData=null;render();otcLogUsage('open_quiz',{disease:S.disease});}},'🎮 Game ôn tập'):null,
+btn({style:{marginLeft:'6px',background:'linear-gradient(135deg,#1D6FE4,#0EA5E9)',border:'none',borderRadius:'7px',padding:'5px 10px',color:'white',fontSize:'12px',fontWeight:700,cursor:'pointer',boxShadow:'0 2px 8px rgba(14,165,233,.35)'},onclick:()=>{window.open('https://dichvucong.dav.gov.vn/congbothuockhongkedon/index','_blank');otcLogUsage('open_dav_otc_list');}},'🔍 Tra cứu thuốc không kê đơn'),
+    btn({style:{marginLeft:'6px',background:'linear-gradient(135deg,#16A34A,#86EFAC)',border:'none',borderRadius:'7px',padding:'5px 10px',color:'white',fontSize:'12px',fontWeight:700,cursor:'pointer',boxShadow:'0 2px 8px rgba(22,163,74,.35)'},onclick:()=>{window.open('https://rxdata.vn/search','_blank');otcLogUsage('open_duogthu_online');}},'📖 Dược thư online'),
 
   );
 
