@@ -1,5 +1,4 @@
-const DATA_META = {"version":"2.2","updated":"12/05/2026","refs":["Blenkinsopp et al. (2025) 10th Ed.","Rutter P. (2026) 6th Ed.","Dược thư QGVN (2018)","Krinsky et al. (2020) 20th Ed."]};
-
+const DATA_META = {"version":"2.4","updated":"01/11/2026","refs":["Blenkinsopp et al. (2025) 10th Ed.","Rutter P. (2026) 6th Ed.","Dược thư QGVN (2018)","Krinsky et al. (2020) 20th Ed.","Tờ hướng dẫn sử dụng các thuốc đang lưu hành tại Việt Nam"]};
 
 
 // ── DRUG SAFETY LOOKUP ────────────────────────────────────────────────
